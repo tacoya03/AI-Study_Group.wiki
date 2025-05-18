@@ -61,6 +61,20 @@ DevOps | CI/CD 스크립트 제안, Dockerfile 자동 생성 등
    * 다양한 LLM 엔진 선택 가능 (GPT-4, Claude 등 선택)
    * 자체 서버 설정 옵션도 제공 (기업 내부망 전용 활용 가능)
 
+### 🔍 Cusor AI 실습
+**1. 프로젝트 하나 준비한다.
+
+<img width="865" alt="f6" src="https://github.com/user-attachments/assets/204c8719-87db-4e7b-9e8b-3818863a1476" />
+
+**2. 우측에 "New Chat" 부분에 "안녕하세요. Cursor Ai 공부중입니다" 라는 문장 추가로 만들어줘 라고 입력한다.<br>
+Ctrl + Shift + Y 하면 위 작성한 코드가 생성되고, Ctrl + N 누를 시 코드가 추가되지 않고 삭제되는 것을 확인할 수 있다.
+
+<img width="1280" alt="f4" src="https://github.com/user-attachments/assets/bfd69687-3ccb-4d34-8ace-f64ecb204213" />
+
+**3. 아래 사진은 Ctrl + Shift + Y 하여 코드가 추가된 화면입니다.
+
+<img width="1280" alt="f5" src="https://github.com/user-attachments/assets/85321e93-5816-4665-94cc-a7faf3be2ea1" />
+
 ---
 ## 📂 MCP (Model Context Protocol)
 
