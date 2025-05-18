@@ -1,4 +1,8 @@
 # Study group OT 과제
+* **Cusor AI**
+* **MCP (Model Context Protocol)**
+* **A2A (Agent2Agent)**
+* **n8n (pronounced “n-eight-n”)**
 
 ## 📂 Cusor AI
 
