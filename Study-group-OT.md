@@ -179,34 +179,23 @@
 ⚙️ DevOps 자동화 | 하나는 로그 분석, 하나는 배포 준비, 하나는 알림 전송
 
 ### 🔍 추가로 도움될만한 내용
-대표적인 A2A 구현 프레임워크
+* **대표적인 A2A 구현 프레임워크**
+   * **AutoGen (by Microsoft):** LLM 에이전트들이 대화로 협업할 수 있는 Python 기반 프레임워크
+   * **CrewAI:** 역할 기반 멀티 에이전트 조정 시스템
+   * **LangGraph (LangChain):** 상태 기반 다중 에이전트 흐름 제어
+   * **OpenAgents:** LLM 기반 앱을 여러 에이전트로 구성
 
-AutoGen (by Microsoft): LLM 에이전트들이 대화로 협업할 수 있는 Python 기반 프레임워크
+* **Agent의 역할 구분 예시**
 
-CrewAI: 역할 기반 멀티 에이전트 조정 시스템
+   * 👨‍🏫 **InstructorAgent:** 목표 정의 및 명령 분해
+   * 🔍 **SearchAgent:** 외부 정보 검색
+   * 🧠 **ThinkAgent:** 논리적 판단 및 분석
+   * 🛠 **ExecuteAgent:** 실제 행동 수행 (API 호출, 코드 실행 등)
 
-LangGraph (LangChain): 상태 기반 다중 에이전트 흐름 제어
-
-OpenAgents: LLM 기반 앱을 여러 에이전트로 구성
-
-Agent의 역할 구분 예시
-
-👨‍🏫 InstructorAgent: 목표 정의 및 명령 분해
-
-🔍 SearchAgent: 외부 정보 검색
-
-🧠 ThinkAgent: 논리적 판단 및 분석
-
-🛠 ExecuteAgent: 실제 행동 수행 (API 호출, 코드 실행 등)
-
-A2A와 관련된 개념
-
-Toolformer: 에이전트가 도구를 자동 호출하는 방식
-
-MCP (Model Context Protocol): 에이전트 간 맥락 공유를 위한 기반 프로토콜
-
-Multi-agent Reinforcement Learning (MARL): A2A를 강화학습 환경에서 구현하는 방식
-
+* **A2A와 관련된 개념**
+   * **Toolformer:** 에이전트가 도구를 자동 호출하는 방식
+   * **MCP (Model Context Protocol):** 에이전트 간 맥락 공유를 위한 기반 프로토콜
+   * **Multi-agent Reinforcement Learning (MARL):** A2A를 강화학습 환경에서 구현하는 방식
 
 ---
 ## 📂 n8n (pronounced “n-eight-n”)
