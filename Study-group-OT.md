@@ -117,7 +117,7 @@ AI 에이전트 시스템 | LangChain, AutoGPT, CrewAI 등의 에이전트 프�
 ---
 ## 📂 A2A (Agent2Agent)
 ### 🔍 A2A (Agent2Agent) 설명
-**A2A(Agent-to-Agent)**는 두 개 이상의 인공지능 에이전트(AI agents)가 서로 직접 소통, 협력, 협상, 조정 또는 의사결정을 수행하는 구조 또는 프로토콜을 의미합니다.**<br>
+**A2A(Agent-to-Agent)는 두 개 이상의 인공지능 에이전트(AI agents)가 서로 직접 소통, 협력, 협상, 조정 또는 의사결정을 수행하는 구조 또는 프로토콜을 의미합니다.**<br>
 **즉, 기존에는 사람 ↔ 에이전트(H2A: Human-to-Agent) 상호작용이 중심이었다면, A2A는 AI들끼리 직접 커뮤니케이션하고, 작업을 분담하거나 지식을 교환하는 방식입니다.**
 
 ### 🔍 A2A (Agent2Agent) 특징
