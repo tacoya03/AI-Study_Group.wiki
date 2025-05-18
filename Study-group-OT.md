@@ -4,6 +4,7 @@
 * **A2A (Agent2Agent)**
 * **n8n (pronounced “n-eight-n”)**
 
+---
 ## 📂 Cusor AI
 
 ### 🔍 Cusor AI란?
@@ -87,7 +88,7 @@ DevOps | CI/CD 스크립트 제안, Dockerfile 자동 생성 등
 
 ### 🔍MCP (Model Context Protocol)란?
 **MCP (Model Context Protocol)는 대규모 언어 모델(LLM, Large Language Model)의 맥락 관리(Context Management)를 위한 프로토콜입니다.**<br>
-**주로 멀티모달 또는 멀티에이전트 환경에서 모델 간 협업, 메모리 공유, 지속적인 상호작용 등을 가능하게 하는 기술적 표준으로 사용됩니다.**
+**주로 멀티모달 또는 멀티에이전트 환경에서 모델 간 협업, 메모리 공유, 지속적인 상호작용 등을 가능하게 하는 기술적 표준으로 사용됩니다.**<br>
 **이 프로토콜은 OpenAI를 포함한 AI 모델 개발자들이 보다 지속적이고 기억력 있는 대화, 상황 인지, 사용자 맞춤화 등을 구현하는 데 사용되고 있으며, 최근에는 여러 LLM 에이전트 프레임워크나 시스템에서 주목받고 있습니다.**
 
 ---
