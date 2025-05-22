@@ -1,1 +1,1 @@
-Welcome to the Study-Group wiki!
+Welcome to the AI-Study_Group wiki!
