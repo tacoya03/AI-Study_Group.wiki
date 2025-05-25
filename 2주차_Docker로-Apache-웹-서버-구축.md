@@ -85,7 +85,7 @@
 
    * 하나의 Apache 서버 컨테이너에서 여러 앱(혹은 리버스 프록시 설정 등)을 관리할 수 있음
 
-   * 다른 웹 앱 (PHP, Python 등)과 연동할 때, Docker Compose로 쉽게 네트워크 연결 가능<br>
+   * 다른 웹 앱 (PHP, Python 등)과 연동할 때, Docker Compose로 쉽게 네트워크 연결 가능<br><br>
 
 * **장점**
    * 손쉬운 배포/버전 관리
