@@ -187,6 +187,15 @@ Docker API 응답 | Docker 데몬과 통신할 때 JSON으로 주고받음 (REST
 ---
 # 🎯 Docker로 Apache Web Server 구축
 
+### n8n 워크플로우 만들기
+
+http://localhost:5678/ 접속
+
+Start from scratch 클릭
+add 하고 Schedule Trigger 클릭
+
+
+
 ### ✅ 실습과정
 ㄱ
 
