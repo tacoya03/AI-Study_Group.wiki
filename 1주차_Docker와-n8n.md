@@ -183,3 +183,16 @@ https://herojoon-dev.tistory.com/248
 
 <img width="1280" alt="a2" src="https://github.com/user-attachments/assets/ee026c6b-d0bb-4ef4-b885-dfdb95d1987f" />
 
+
+<br>**2. 명령프롬포트(cmd)창에 "docker info"라고 입력한다**
+
+![스크린샷 2025-05-26 201434](https://github.com/user-attachments/assets/e46542d6-68f3-499e-9e3f-8d25fb7bfcb8)
+
+<br>**3. 인터넷 웹 브라우저에 "http://localhost:5678" 입력하면 아래와 같이 나타난다
+
+![스크린샷 2025-05-26 201651](https://github.com/user-attachments/assets/b21165a6-cabc-4e70-aceb-dd612e9bf26e)
+
+<br>**4. 계정 생성을 완료하면 아래와 같이 나타난다**
+
+![스크린샷 2025-05-26 202253](https://github.com/user-attachments/assets/5e8fedaa-777d-4d29-82fa-c2d378bb9839)
+
