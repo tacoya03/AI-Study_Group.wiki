@@ -197,5 +197,9 @@ add 하고 Schedule Trigger 클릭
 
 
 ### ✅ 실습과정
-ㄱ
+**1. "Docker Desktop" 프로그램을 실행시키고**<br>
+**n8n 실행을 위해, 명령프롬포트 창에 아래와 같이 입력한다**
 
+~~~
+docker run -it --rm -p 5678:5678 -e TZ=Asia/Seoul -v C:/Users/sungm/.n8n:/home/node/.n8n n8nio/n8n
+~~~
