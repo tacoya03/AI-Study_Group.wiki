@@ -191,37 +191,25 @@ Docker API 응답 | Docker 데몬과 통신할 때 JSON으로 주고받음 (REST
 
 ### ✅ 실습과정
 **1. "Docker Desktop" 프로그램을 실행시키고**<br>
-**n8n 실행을 위해, 명령프롬포트 창에 아래와 같이 입력한다**
+**저번 시간에 만들어둔 "n8n" 컨테이너를 실행시킨다.**
 
-~~~
-docker run -it --rm -p 5678:5678 -e TZ=Asia/Seoul -v C:/Users/desktopname/.n8n:/home/node/.n8n n8nio/n8n
-~~~
+![스크린샷 2025-05-29 003802](https://github.com/user-attachments/assets/130fd343-ac53-4df3-bab2-efdad41188be)
 
-<br>**2. 아래와 같이 로컬 호스트 주소가 나온다면**<br>
-**로컬 호스트 주소인 "http://localhost:5678" 복사해서, 인터넷 브라우저에 붙여넣는다.**
+<br>**2. "http://localhost:5678" 주소를 인터넷 브라우저에 붙여넣고**<br>
+**"Start from scratch" 눌러 workflow 생성한다. 이름은 "Test" 지정했습니다.**
 
-![스크린샷 2025-05-27 234545](https://github.com/user-attachments/assets/80c105bb-ae79-4179-8645-03a761980376)
+![스크린샷 2025-05-29 005232](https://github.com/user-attachments/assets/cd74abdf-7b43-428c-b912-eb01ca400084)
 
-<br>**3. 접속하면 아래와 같이 나타나게 된다.**
+<br>**3. Add를 눌러 "Schedule Trigger" 생성해서 매일 오전 8시에 알림을 보내도록 설정**
 
-![스크린샷 2025-05-27 234823](https://github.com/user-attachments/assets/fb24d45b-4172-4133-b3e5-340cb40fb4d7)
+![스크린샷 2025-05-29 010058](https://github.com/user-attachments/assets/812ac8d4-fd00-4239-890c-0790054329d1)
 
-<br>**4. "Start from scratch" 클릭해서 생성한다. 이름은 "Test" 지정했습니다.**
+<br>**4. "Schedule Trigger"는 기본 시간 셋팅값이 뉴욕시간을 받아오게 되어있습니다.**<br>
+**이를 서울 시간으로 받아오는 코드를 생성하기 위해**<br>
 
-![스크린샷 2025-05-27 234958](https://github.com/user-attachments/assets/f4c6e937-0446-4ca6-bcd5-104562c76957)
+**Add를 눌러 "Code"를 아래와 같이 생성뉴욕과 서울은 13시간 차이나서 그 문제점을 보완하는 코드를 작성해보았습니다.**
 
-<br>**5. Add에서 "schedule Trigger" 생성한다.**<br>
-**매일 오전 8시에 사용자에게 알림을 보내도록 설정한다.**
 
-![스크린샷 2025-05-27 235316](https://github.com/user-attachments/assets/fa0d4dc7-ce6d-4b24-8595-04a1c7e6f64e)
 
-<br>**6. 실행을 해 보았을 때, n8n 시작하는 부분에서 서울 시간을 사용하도록 설정하였지만, 뉴욕 시간대로 표기가 되었다.**
-
-![스크린샷 2025-05-27 235457](https://github.com/user-attachments/assets/40b78c88-7b8a-4e27-b813-50c8da223b3f)
-
-<br>**6-1. 서울 시간을 사용하도록 설정 되었는지 확인하기 위해 명령프롬포트를 연다.**<br>
-**"Ubuntu" 실행을 위해, "wsl" 명령어를 입력한다.**<br>
-**"date" 입력해 wsl 시간을 확인하니 UTC(세계 협정시)인 영국에 맞춰져 있는 것을 확인할 수 있다.**
-
-![스크린샷 2025-05-28 001939](https://github.com/user-attachments/assets/f410d1ac-731e-4f68-b175-e77295bee553)
-
+---
+ㅔ
