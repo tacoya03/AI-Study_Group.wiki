@@ -247,11 +247,6 @@ hour: kst.getHours(),
 
 ![스크린샷 2025-05-29 000151](https://github.com/user-attachments/assets/5bf9d235-6859-4aae-8273-7a73cd3e5ceb)
 
-**완성**
+<br>**매일 오전 8시에 Gmail 알림 받도록 설정하기 성공!!**
 
 ![스크린샷 2025-05-29 002322](https://github.com/user-attachments/assets/ae04d53a-41a7-415e-a5f9-e1f5813e7210)
-
-
-
----
-ㅔ
