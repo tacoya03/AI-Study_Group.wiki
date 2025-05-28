@@ -205,9 +205,41 @@ Docker API 응답 | Docker 데몬과 통신할 때 JSON으로 주고받음 (REST
 ![스크린샷 2025-05-29 010058](https://github.com/user-attachments/assets/812ac8d4-fd00-4239-890c-0790054329d1)
 
 <br>**4. "Schedule Trigger"는 기본 시간 셋팅값이 뉴욕시간을 받아오게 되어있습니다.**<br>
-**이를 서울 시간으로 받아오는 코드를 생성하기 위해**<br>
+**이를 서울 시간으로 받아오는 코드를 생성하기 위해 Add로 "Code" 생성한다.**<br>
 
-**Add를 눌러 "Code"를 아래와 같이 생성뉴욕과 서울은 13시간 차이나서 그 문제점을 보완하는 코드를 작성해보았습니다.**
+![스크린샷 2025-05-29 011209](https://github.com/user-attachments/assets/1b4eb345-b1f0-4fef-8d07-3dd06fa4f61a)
+
+<br>**5. 서울 시간으로 셋팅하기 위해, 뉴욕과 서울은 13시간 차이나는 문제점을 보완하는 코드를 작성해보았습니다.**
+
+~~~
+const now = new Date();
+const kst = new Date(now.getTime() + 13 * 60 * 60 * 1000);
+return [{
+kst_now: kst.toISOString(),
+hour: kst.getHours(),
+}];
+~~~
+
+<br>**6. Add를 눌러 "Send Email" 에서 "Send an Email"로 추가하고 "Credential" 생성한다**
+* User: **Gmail 계정**
+* Password: **앱 비밀번호**
+* Host: **smtp.gmail.com**
+* Port: **465**
+* SSL/TLS: **ON**
+
+![스크린샷 2025-05-29 013241](https://github.com/user-attachments/assets/6ee88a3f-ff32-461d-adc3-451e4a5c5352)
+
+<br>**7. 내 Gmail로 "Good Morning!" 제목으로 "안녕하세요. 오늘도 좋은 아침입니다!" 받도록 설정**
+* Operation: Send
+* From Email: 내 Gmail
+* To Email: 내 Gmail
+* Subject: Good Morning!
+* Email Format: Text
+* Text: 안녕하세요. 오늘도 좋은 아침입니다!
+
+![스크린샷 2025-05-29 013707](https://github.com/user-attachments/assets/fb75fb58-7d72-4080-93b9-a18644d7511b)
+
+
 
 
 
