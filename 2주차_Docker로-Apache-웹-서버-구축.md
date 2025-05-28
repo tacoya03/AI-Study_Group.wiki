@@ -207,7 +207,7 @@ Docker API 응답 | Docker 데몬과 통신할 때 JSON으로 주고받음 (REST
 <br>**4. "Schedule Trigger"는 기본 시간 셋팅값이 뉴욕시간을 받아오게 되어있습니다.**<br>
 **이를 서울 시간으로 받아오는 코드를 생성하기 위해 Add로 "Code" 생성한다.**<br>
 
-![스크린샷 2025-05-29 011209](https://github.com/user-attachments/assets/1b4eb345-b1f0-4fef-8d07-3dd06fa4f61a)
+![스크린샷 2025-05-29 014333](https://github.com/user-attachments/assets/0c5ea16b-7f63-40c5-bfc2-e641379cb266)
 
 <br>**5. 서울 시간으로 셋팅하기 위해, 뉴욕과 서울은 13시간 차이나는 문제점을 보완하는 코드를 작성해보았습니다.**
 
@@ -239,7 +239,17 @@ hour: kst.getHours(),
 
 ![스크린샷 2025-05-29 013707](https://github.com/user-attachments/assets/fb75fb58-7d72-4080-93b9-a18644d7511b)
 
+<br>**8. 올바르게 셋팅이 되었는지 확인하기 위해 "Schedule Trigger" 시간을 2분 간격으로 전송하도록 설정**
 
+![스크린샷 2025-05-29 000216](https://github.com/user-attachments/assets/a2c3c8e4-0567-4f28-adc8-36cace0ccfdd)
+
+<br>**9. 2분마다 메일이 정상적으로 오는지 확인**
+
+![스크린샷 2025-05-29 000151](https://github.com/user-attachments/assets/5bf9d235-6859-4aae-8273-7a73cd3e5ceb)
+
+**완성**
+
+![스크린샷 2025-05-29 002322](https://github.com/user-attachments/assets/ae04d53a-41a7-415e-a5f9-e1f5813e7210)
 
 
 
