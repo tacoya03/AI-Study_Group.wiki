@@ -260,5 +260,31 @@ hour: kst.getHours(),
 ### ✅ 실습과정
 어케 함
 
+
+
+---
+기본 파일 이름 규칙
+보통 그 기본 파일이 바로 index.html 입니다.
+
+사용자가 주소창에 http://localhost:8080/ 처럼 폴더 경로까지만 입력해도,
+
+웹 서버는 자동으로 그 폴더 안의 index.html 파일을 찾아서 보여줍니다.
+
+---
+정적 HTML 페이지 서빙
+
+Apache HTTP Server를 Docker 컨테이너로 실행해서
+내가 만든 HTML 파일을 웹 브라우저에서 볼 수 있도록 하는 것.
+---
+실행코드
+docker run -d --name my-apache \
+  -p 8080:80 \
+  -v $PWD/my-site:/usr/local/apache2/htdocs/ \
+  httpd
+---
+
+httpd → 기본 Apache 웹서버 이미지
+---
+
 ---
 ㅔ
