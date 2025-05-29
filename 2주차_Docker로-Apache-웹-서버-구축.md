@@ -247,7 +247,9 @@ hour: kst.getHours(),
 
 ![스크린샷 2025-05-29 000151](https://github.com/user-attachments/assets/5bf9d235-6859-4aae-8273-7a73cd3e5ceb)
 
-<br>**🔥매일 오전 8시에 Gmail 알림 받도록 설정하기 성공!!🔥**
+
+### ✅ 실습결과
+**🔥매일 오전 8시에 Gmail 알림 받도록 설정하기 성공!!🔥**
 
 ![스크린샷 2025-05-29 002322](https://github.com/user-attachments/assets/ae04d53a-41a7-415e-a5f9-e1f5813e7210)
 
@@ -256,10 +258,39 @@ hour: kst.getHours(),
 # 🎯 Docker와 Apache
 
 ## **Docker를 사용하여 Apache 실습하기**
+* **정적 HTML 페이지 서빙**
+   * **Apache HTTP Server를 Docker 컨테이너로 실행해서, 내가 만든 HTML 파일을 웹 브라우저에서 볼 수 있도록 하는 실습**
 
 ### ✅ 실습과정
-어케 함
+**1. Docker에서 "my-apache" 컨테이너 생성을 위해 아래 코드가 필요하다**
 
+~~~
+docker run -d --name my-apache \
+  -p 8080:80 \
+  -v $PWD/my-site:/usr/local/apache2/htdocs/ \
+  httpd
+~~~
+
+<br>**2. 명령 프롬포트에서 코드를 실행함으로써, "my-apache" 컨테이너를 생성한다**
+
+![스크린샷 2025-05-29 230634](https://github.com/user-attachments/assets/bdd98e1a-122e-4c1c-a8ba-d30f91f7fc77)
+
+<br>**3. 아래 사진과 같이 Docker에서 컨테이너가 생성이 되었고**<br>
+**실행시키고, 인터넷 브라우저에서 "http://localhost:8080/" 접속한다**
+
+![스크린샷 2025-05-30 005955](https://github.com/user-attachments/assets/50e1b19f-be3d-4e24-a5ac-2fe2ada33d9b)
+
+<br>**4. 현재 "index.html" 파일이 존재하지 않기 때문에, "Index of/"가 출력이 된다**
+
+![스크린샷 2025-05-29 184323](https://github.com/user-attachments/assets/6fbf84a9-d49a-4fb5-898f-1d521f237624)
+
+<br>**5. 폴더 경로를 따라가서 "index.html" 파일을 생성해주고, 내부에 간단하게 입력해주었다**<br>
+
+
+### ✅ 실습결과
+**🔥정상적으로 출력되는 것을 확인할 수 있다.🔥**
+
+![스크린샷 2025-05-30 010316](https://github.com/user-attachments/assets/cb56b4d7-7421-436d-bc8d-9945b51ce231)
 
 
 ---
@@ -271,10 +302,7 @@ hour: kst.getHours(),
 웹 서버는 자동으로 그 폴더 안의 index.html 파일을 찾아서 보여줍니다.
 
 ---
-정적 HTML 페이지 서빙
 
-Apache HTTP Server를 Docker 컨테이너로 실행해서
-내가 만든 HTML 파일을 웹 브라우저에서 볼 수 있도록 하는 것.
 ---
 실행코드
 docker run -d --name my-apache \
