@@ -185,9 +185,9 @@ Docker API 응답 | Docker 데몬과 통신할 때 JSON으로 주고받음 (REST
 
 
 ---
-# 🎯 Docker로 Apache Web Server 구축
+# 🎯 Docker로 n8n 제작해보기
 
-## **n8n으로 정해진 시간마다 메일로 알림보내기 제작**
+## **n8n으로 정해진 시간마다 Gmail로 알림받기 제작**
 
 ### ✅ 실습과정
 **1. "Docker Desktop" 프로그램을 실행시키고**<br>
@@ -250,3 +250,15 @@ hour: kst.getHours(),
 <br>**🔥매일 오전 8시에 Gmail 알림 받도록 설정하기 성공!!🔥**
 
 ![스크린샷 2025-05-29 002322](https://github.com/user-attachments/assets/ae04d53a-41a7-415e-a5f9-e1f5813e7210)
+
+
+---
+# 🎯 Docker와 Apache
+
+## **Docker를 사용하여 Apache 실습하기**
+
+### ✅ 실습과정
+어케 함
+
+---
+ㅔ
