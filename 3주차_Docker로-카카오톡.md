@@ -123,7 +123,7 @@ n8n의 HTTP Request 노드는 Query Parameters에서 입력한 값을 **자동�
 ![스크린샷 2025-06-09 220908](https://github.com/user-attachments/assets/141cf51b-fa72-4453-aad4-5bb329476c86)
 
 ---
-9-1. $json["response"]["body"]["items"][0] 써야하는 이유<br>
+9-1. **$json["response"]["body"]["items"][0]** 붙여야 하는 이유?<br>
 **정확한 위치값을 입력해야 하기 때문**에 꼭 사용해야 한다.
 
 ![스크린샷 2025-06-09 180838](https://github.com/user-attachments/assets/bbb73d27-e69e-4bb2-9f75-ae3c76342afd)
