@@ -10,7 +10,7 @@
 
 ---
 ### ✅실습과정
-1. "docker desktop" 프로그램에서 "n8n" 컨테이너 생성
+1. "docker desktop" 프로그램에서 **"n8n" 컨테이너 생성**
 ```
 docker run -d --name n8n -p 5678:5678 -e N8N_BASIC_AUTH_ACTIVE=true -e N8N_BASIC_AUTH_USER=admin -e N8N_BASIC_AUTH_PASSWORD=admin123 -e TZ=Asia/Seoul -v n8n_data:/home/node/.n8n --restart unless-stopped n8nio/n8n
 ```
@@ -43,7 +43,7 @@ docker run -d --name n8n -p 5678:5678 -e N8N_BASIC_AUTH_ACTIVE=true -e N8N_BASIC
 ![스크린샷 2025-06-04 1721362](https://github.com/user-attachments/assets/d9292d00-f026-4777-aefd-5f11f3d17ac8)
 
 ---
-6. 아래와 같이 입력하고 "미리보기" 클릭
+6. 아래와 같이 입력하고 **"미리보기" 클릭**
 * serviceKey: **(일반 인증키)**
 * returnType: **json**
 * numOfRows: **1**
@@ -55,13 +55,13 @@ docker run -d --name n8n -p 5678:5678 -e N8N_BASIC_AUTH_ACTIVE=true -e N8N_BASIC
 ![스크린샷 2025-06-09 213454](https://github.com/user-attachments/assets/f95e398e-0a64-4acd-9e76-78b3ea1247e8)
 
 ---
-7. 작성 후, 미리보기를 보면 각각의 정보를 알 수 있습니다
+7. 작성 후, **미리보기**를 보면 각각의 정보를 알 수 있습니다
 * pm10Value: **미세먼지 농도**
 * pm25Value: **초미세먼지 농도**
 * dataTime: **정보 받아 온 시간대**
 
 ---
-8. "HTTP Request" 정보를 아래와 같이 입력한다
+8. **"HTTP Request"** 정보를 아래와 같이 입력한다
 * Method: **GET**
 * URL: **(End Point) + (/getMsrstnAcctoRltmMesureDnsty)**
 * Authentication: **None**
