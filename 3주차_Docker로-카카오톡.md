@@ -1,14 +1,8 @@
- 카카오톡은 공식적인 자동화 API를 제공하지 않기 때문에 우회적인 방법을 사용<br>
+# 🎯 Docker 활용하여 카카오톡 사용하기
+## ⭐ 카카오톡은 공식적인 자동화 API를 제공하지 않음
+**챗봇을 사용해 우회해서 하는 방법이 있음**
 
-docker desktop에서 편리하게 실행할 수 있도록 컨테이너 생성하는 코드
-
-```
-docker run -d --name n8n -p 5678:5678 -e N8N_BASIC_AUTH_ACTIVE=true -e N8N_BASIC_AUTH_USER=admin -e N8N_BASIC_AUTH_PASSWORD=admin123 -e TZ=Asia/Seoul -v n8n_data:/home/node/.n8n --restart unless-stopped n8nio/n8n
-```
-
-docker ps cmd에 쳐서 CLI에서 포트 매핑 확인<br>
-http://localhost:5678 접속
-
+---
 # 🎯 docker를 사용하여 공공데이터 정보 받아오기
 
 ## ⭐ 공공데이터 활용 미세먼지 정보 표시
@@ -16,17 +10,20 @@ http://localhost:5678 접속
 
 ---
 ### ✅실습과정
-**1. 명"docker desktop" 프로그램에서 "n8n" 컨테이너 생성**
+**1. "docker desktop" 프로그램에서 "n8n" 컨테이너 생성**
+```
+docker run -d --name n8n -p 5678:5678 -e N8N_BASIC_AUTH_ACTIVE=true -e N8N_BASIC_AUTH_USER=admin -e N8N_BASIC_AUTH_PASSWORD=admin123 -e TZ=Asia/Seoul -v n8n_data:/home/node/.n8n --restart unless-stopped n8nio/n8n
+```
 
 ![스크린샷 2025-06-09 194953](https://github.com/user-attachments/assets/4258b27c-de48-48eb-a17e-8a72cda13eb0)
 
 ---
-<br>**2. 명령 프롬포트 창에서 "docker ps" 입력해, 정상적으로 생성되었는지 확인**
+**2. 명령 프롬포트 창에서 "docker ps" 입력해, 포트매핑 확인**
 
 ![스크린샷 2025-06-09 195035](https://github.com/user-attachments/assets/32a5cffa-aadf-4db0-888b-8fc78384545d)
 
 ---
-<br>**3. "Schedule Trigger" 테스트를 위해 임시로, 매일 오후 7시 30분에 미세먼지 상태를 "Gmail"로 받도록 설정**<br>
+**3. "Schedule Trigger" 테스트를 위해 임시로, 매일 오후 7시 30분에 미세먼지 상태를 "Gmail"로 받도록 설정**<br>
 * Trigger Interval: **Days**
 * Days Between Triggers: **1**
 * Trigger at Hour: **7pm**
@@ -35,18 +32,18 @@ http://localhost:5678 접속
 ![스크린샷 2025-06-09 194432](https://github.com/user-attachments/assets/4af43891-a013-4a8e-98db-29769a3f97f3)
 
 ---
-<br>**4. "https://www.data.go.kr/" 공공데이터 포털에서, "한국환경공단_에어코리아_대기오염정보" 활용 신청을 진행한다**
+**4. "https://www.data.go.kr/" 공공데이터 포털에서, "한국환경공단_에어코리아_대기오염정보" 활용 신청을 진행한다**
 
 ![스크린샷 2025-06-04 144359](https://github.com/user-attachments/assets/61008ea9-c6a2-45a4-8d4e-f4c7d7dd0e11)
 
 ---
-<br>**5. 활용목적: 연구(논문 등) / docker 활용 개인공부**<br>
+**5. 활용목적: 연구(논문 등) / docker 활용 개인공부**<br>
 **우리는 이번 실습에서 "측정소별 실시간 측정정보 조회"를 사용합니다.**
 
 ![스크린샷 2025-06-04 1721362](https://github.com/user-attachments/assets/d9292d00-f026-4777-aefd-5f11f3d17ac8)
 
 ---
-<br>**6. 아래와 같이 입력하고 "미리보기" 클릭**
+**6. 아래와 같이 입력하고 "미리보기" 클릭**
 * serviceKey: (일반 인증키)
 * returnType: json
 * numOfRows: 1
@@ -58,13 +55,13 @@ http://localhost:5678 접속
 ![스크린샷 2025-06-09 213454](https://github.com/user-attachments/assets/f95e398e-0a64-4acd-9e76-78b3ea1247e8)
 
 ---
-<br>**7. 작성 후, 미리보기를 보면 각각의 정보를 알 수 있습니다**
+**7. 작성 후, 미리보기를 보면 각각의 정보를 알 수 있습니다**
 * pm10Value: **미세먼지 농도**
 * pm25Value: **초미세먼지 농도**
 * dataTime: **정보 받아 온 시간대**
 
 ---
-<br>**8. "HTTP Request" 정보를 아래와 같이 입력한다**
+**8. "HTTP Request" 정보를 아래와 같이 입력한다**
 * Method: **GET**
 * URL: **(End Point) + (/getMsrstnAcctoRltmMesureDnsty)
 * Authentication: None
@@ -91,7 +88,7 @@ http://localhost:5678 접속
 ![스크린샷 2025-06-09 220650](https://github.com/user-attachments/assets/93279bc7-3f82-4c43-9b7d-6d16df389412)
 
 ---
-<br>**8-1. "/getMsrstnAcctoRltmMesureDnsty" 왜 붙여야 하는가?**
+**8-1. "/getMsrstnAcctoRltmMesureDnsty" 왜 붙여야 하는가?**
 붙이는 이유: "측정소에 따른 실시간 측정 농도"를 가져오는 API 라는 의미
 
 <br>**8-2. "serviceKey" 에서 인코딩이 아닌 디코딩을 사용하는 이유?<br>
@@ -103,7 +100,7 @@ http://localhost:5678 접속
 프로그램 내에서 파라미터를 따로 전달할 때 (n8n, Python, Postman 등) | ✅ 디코딩된 키 | 프레임워크(n8n 등)가 자동으로 URL 인코딩 처리하기 때문
 
 ---
-<br>**9. "Send Email" 아래와 같이 입력한다**
+**9. "Send Email" 아래와 같이 입력한다**
 * Credential to connect with: **SMTP account**
 * Operation: **Send**
 * From Email: (받을 이메일)
@@ -125,7 +122,8 @@ http://localhost:5678 접속
 
 ![스크린샷 2025-06-09 220908](https://github.com/user-attachments/assets/141cf51b-fa72-4453-aad4-5bb329476c86)
 
-<br>**9-1. $json["response"]["body"]["items"][0] 써야하는 이유**<br>
+---
+**9-1. $json["response"]["body"]["items"][0] 써야하는 이유**<br>
 **정확한 위치값을 입력해야 하기 때문에 꼭 사용해야 한다.**
 
 ![스크린샷 2025-06-09 180838](https://github.com/user-attachments/assets/bbb73d27-e69e-4bb2-9f75-ae3c76342afd)
