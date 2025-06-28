@@ -1,6 +1,6 @@
-🎯 스터디 정리 6/28(토) 
+# 🎯 스터디 정리 6/28(토) 
 
-📂 API
+## 📂 API
 
 ### 🔍 API란?
 * **Application Programming Interface**의 약자
